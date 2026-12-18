@@ -1,6 +1,6 @@
 # 2.º ASIR — Prácticas de Inteligencia Artificial
 
-Repositorio de prácticas de **2.º de ASIR** del **IES Calderón de la Barca** (Sergio Batres).
+Repositorio de prácticas de **2.º de ASIR** del **IES Calderón de la Barca** (**Grupo 4**).
 
 ## 🌐 Web publicada (GitHub Pages)
 
@@ -12,8 +12,8 @@ Repositorio de prácticas de **2.º de ASIR** del **IES Calderón de la Barca** 
 ## 📋 Práctica 13 · El laboratorio de prompts
 
 * **Módulo:** 13. Aplicaciones e ingeniería de prompts
-* **Grupo 4:** Sergio Batres, Víctor Verjano y Javier Peromingo
-* **Centro:** IES Calderón de la Barca (2.º ASIR)
+* **Grupo:** Grupo 4 (2.º ASIR)
+* **Equipo:** Mac mini Apple M4 (16 GB)
 * **Escenario:** Guion de un vídeo de 60 segundos para promocionar las jornadas de puertas abiertas de FP (SMR y ASIR)
 * **Restricción obligatoria:** Grabable por dos alumnos con un móvil y sin música con derechos de autor
 * **Comprobación del grupo (cronómetro):** 58 segundos reales en lectura en voz alta (guion de Gemini)
